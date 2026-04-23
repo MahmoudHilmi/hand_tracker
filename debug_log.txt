@@ -1,0 +1,4 @@
+Mediapipe file: C:\Users\PC\AppData\Roaming\Python\Python314\site-packages\mediapipe\__init__.py
+Mediapipe dir: ['Image', 'ImageFormat', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', '__version__', 'tasks']
+Environ: No PYTHONPATH
+CWD: D:\main\__hand_tracking
